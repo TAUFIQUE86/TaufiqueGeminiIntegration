@@ -59,4 +59,12 @@ public class GeminiController {
     public Flux<String> chat(@RequestParam("prompt") String prompt) {
         return genimiService.askStreaming(new Prompt(prompt));
     }
+
+
+
+        @GetMapping("/test")
+        public String test() {
+            return "Railway is working!";
+        }
+
 }
